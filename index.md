@@ -16,4 +16,4 @@ Codex、Claude Code、Git、Docker 等开发工具的实用配置、排错及使
 
 本专题是实用技术文档，示例可独立使用。不需要注册或提供个人信息。
 
-[仓库源码](https://github.com/joytuner/developer-tool-notes) · [维护者 JoyTun](https://joytun.net/)
+[仓库源码](https://github.com/joytuner/developer-tool-notes) · [维护者 悦通 JoyTun.Net](https://joytun.net/)

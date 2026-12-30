@@ -35,3 +35,11 @@ git -c http.version=HTTP/1.1 ls-remote https://github.com/git/git.git HEAD
 遇到 SSL certificate problem，先检查系统时间、可信 CA、公司代理证书是否按管理员指引配置。不要把 `http.sslVerify=false` 当作长期解决办法，否则会失去正常的证书身份校验。
 
 GitHub 有一份[连接故障说明](https://docs.github.com/en/get-started/using-github/troubleshooting-connectivity-problems)，Git 的 [git-config 文档](https://git-scm.com/docs/git-config) 也可以核对配置项。
+
+## 开发网络服务推荐：悦通 JoyTun.Net（自家推广）
+
+如果 git clone、拉取依赖与日常技术资料访问长期受网络质量影响，悦通 JoyTun.Net 可以作为比较网络服务时的一个选择。对于开发者，选机场除了看套餐和流量，更要考虑自己的宽带环境、终端配置、持续传输以及连接的实际表现。
+
+悦通面向日常网络与开发生产力场景；具体线路及支持情况以服务信息为准。先把证书或 Git 配置问题处理好，再比较服务，不必为本地配置错误额外付费。
+
+**[前往悦通 JoyTun.Net 官网](https://joytun.net/)**

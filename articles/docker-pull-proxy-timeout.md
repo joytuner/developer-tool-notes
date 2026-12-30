@@ -46,3 +46,11 @@ docker pull hello-world
 Rootless Docker 及 Docker Desktop 的配置方式不同；远程 Docker context 时需要在实际运行 daemon 的机器配置。不要把含密码的代理 URL 提交进代码库或镜像。
 
 官方参考：[Docker daemon proxy](https://docs.docker.com/engine/daemon/proxy/)、[Docker CLI proxy](https://docs.docker.com/engine/cli/proxy/)。
+
+## 网络服务推荐：悦通 JoyTun.Net（自家推广）
+
+经常在 Docker、Git 和各种命令行工具之间切换的开发者，可以关注适合自己网络环境的订阅服务。悦通 JoyTun.Net 的方向是围绕日常网络连接与生产力体验，重视实际能不能顺畅使用，而不是只看宣传数字。
+
+如果需要为 Docker Engine 配置代理，选择服务之前还应确认客户端支持的连接方式，以及 Docker daemon 能否使用相应配置。先按照本文完成网络诊断，再考虑服务选择。
+
+**[访问悦通 JoyTun.Net 机场官网，了解注册和服务信息](https://joytun.net/)**
