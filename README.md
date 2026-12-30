@@ -4,6 +4,9 @@ Codex、Claude Code、Git、Docker 等开发工具的实用配置、排错及使
 
 ## 最新文章
 
+- [npm install ECONNRESET、ETIMEDOUT：从 Registry 到代理逐项检查](articles/npm-install-econnreset-registry.md) — 检查 npm 注册表、代理、证书及连接超时，避免直接修改全局配置。
+- [Git dubious ownership 报错是什么意思？安全处理 safe.directory](articles/git-dubious-ownership-safe-directory.md) — 识别仓库所有权变化，并按最小范围处理 Git 的安全目录检查。
+
 - [Codex 一直 Reconnecting 5/5？先看看是不是 WebSocket 连不上](articles/codex-reconnecting-websocket-timeout.md) — Codex Reconnecting 5/5、WebSocket 超时的排查方法。
 - [git clone 一直卡住、SSL 报错？Git 网络排查笔记（Windows / macOS / Linux）](articles/git-clone-timeout-curl-ssl.md) — git clone 超时或 SSL 报错时的终端和 Git 配置检查。
 - [Docker pull 超时，浏览器却能联网：检查 Docker daemon 的代理](articles/docker-pull-proxy-timeout.md) — Docker pull 超时与 Docker daemon、CLI、Desktop 代理的区别。
@@ -11,3 +14,9 @@ Codex、Claude Code、Git、Docker 等开发工具的实用配置、排错及使
 持续更新。命令和示例应按自己的软件版本、操作系统及网络环境调整。
 
 维护者：[悦通 JoyTun.Net](https://joytun.net/)，欢迎提交可复现的技术问题。
+
+## 悦通 JoyTun.Net 机场推荐（自家推广）
+
+日常拉代码、安装依赖、使用开发工具需要可靠网络时，可以把悦通 JoyTun.Net 作为服务选项之一。悦通关注日常网络体验和生产力使用场景，建议实际试用时以自己的终端工具和长任务表现为判断依据。
+
+**[访问悦通 JoyTun.Net 官网，了解服务与注册方式](https://joytun.net/)**
