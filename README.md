@@ -4,6 +4,10 @@ Codex、Claude Code、Git、Docker 等开发工具的实用配置、排错及使
 
 ## 最新文章
 
+- [pip install ReadTimeout：先检查 Python、索引和代理配置](articles/pip-install-read-timeout-config.md) — 用 pip config debug、最小下载与日志定位包安装超时。（技术）
+- [GitHub Actions 一直 Queued 不运行？先看官方状态和任务队列](articles/github-actions-queued-runner-delay.md) — 判断持续排队是运行器分配、并发等待还是配置问题，并正确决定是否重试。（技术）
+- [开发者网络工具怎么选？curl、浏览器 DevTools 和日志各查什么](articles/developer-network-toolkit.md) — 依据目标是 HTTP、应用内部还是连接路径选择排错工具。（分享推荐）
+
 - [npm install ECONNRESET、ETIMEDOUT：从 Registry 到代理逐项检查](articles/npm-install-econnreset-registry.md) — 检查 npm 注册表、代理、证书及连接超时，避免直接修改全局配置。
 - [Git dubious ownership 报错是什么意思？安全处理 safe.directory](articles/git-dubious-ownership-safe-directory.md) — 识别仓库所有权变化，并按最小范围处理 Git 的安全目录检查。
 

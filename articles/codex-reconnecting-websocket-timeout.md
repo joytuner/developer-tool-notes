@@ -2,6 +2,7 @@
 layout: default
 title: "Codex 一直 Reconnecting 5/5？先看看是不是 WebSocket 连不上"
 description: "Codex Reconnecting 5/5、WebSocket 超时的排查方法。"
+date: 2026-12-31
 ---
 
 # Codex 一直 Reconnecting 5/5？先看看是不是 WebSocket 连不上

@@ -2,6 +2,7 @@
 layout: default
 title: "Docker pull 超时，浏览器却能联网：检查 Docker daemon 的代理"
 description: "Docker pull 超时与 Docker daemon、CLI、Desktop 代理的区别。"
+date: 2026-12-31
 ---
 
 # Docker pull 超时，浏览器却能联网：检查 Docker daemon 的代理

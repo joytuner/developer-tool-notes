@@ -2,6 +2,7 @@
 layout: default
 title: "git clone 一直卡住、SSL 报错？Git 网络排查笔记（Windows / macOS / Linux）"
 description: "git clone 超时或 SSL 报错时的终端和 Git 配置检查。"
+date: 2026-12-31
 ---
 
 # git clone 一直卡住、SSL 报错？Git 网络排查笔记（Windows / macOS / Linux）
