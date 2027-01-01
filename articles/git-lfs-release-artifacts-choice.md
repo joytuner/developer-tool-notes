@@ -3,6 +3,7 @@ layout: default
 title: "Git LFS、GitHub Release、普通 Git：大文件到底该放哪？"
 description: "按文件编辑频率、发布用途和协作者下载成本做选择。"
 date: 2027-01-01
+last_modified_at: 2027-01-01
 ---
 
 # Git LFS、GitHub Release、普通 Git：大文件到底该放哪？

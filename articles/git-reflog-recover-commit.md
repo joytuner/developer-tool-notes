@@ -3,6 +3,7 @@ layout: default
 title: "Git reset 后提交找不到了？用 reflog 建一个恢复分支"
 description: "通过本地引用日志查找丢失提交，先保留分支再核验差异。"
 date: 2027-01-01
+last_modified_at: 2027-01-01
 ---
 
 # Git reset 后提交找不到了？用 reflog 建一个恢复分支

@@ -3,6 +3,7 @@ layout: default
 title: "GitHub Actions 一直 Queued 不运行？先看官方状态和任务队列"
 description: "判断持续排队是运行器分配、并发等待还是配置问题，并正确决定是否重试。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # GitHub Actions 一直 Queued 不运行？先看官方状态和任务队列

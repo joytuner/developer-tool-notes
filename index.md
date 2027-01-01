@@ -2,6 +2,7 @@
 layout: default
 title: "开发工具实战笔记"
 description: "Codex、Claude Code、Git、Docker 等开发工具的实用配置、排错及使用笔记。"
+last_modified_at: 2027-01-01
 ---
 
 # 开发工具实战笔记

@@ -3,6 +3,7 @@ layout: default
 title: "GitHub Actions 每次都重新下载依赖？检查 Cache Key 和锁文件"
 description: "以锁文件哈希作为缓存依据，区分精确命中与后备缓存。"
 date: 2027-01-01
+last_modified_at: 2027-01-01
 ---
 
 # GitHub Actions 每次都重新下载依赖？检查 Cache Key 和锁文件

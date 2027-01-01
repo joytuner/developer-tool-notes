@@ -3,6 +3,7 @@ layout: default
 title: "pip install ReadTimeout：先检查 Python、索引和代理配置"
 description: "用 pip config debug、最小下载与日志定位包安装超时。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # pip install ReadTimeout：先检查 Python、索引和代理配置

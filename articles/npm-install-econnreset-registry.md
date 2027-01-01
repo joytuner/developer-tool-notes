@@ -3,6 +3,7 @@ layout: default
 title: "npm install ECONNRESET、ETIMEDOUT：从 Registry 到代理逐项检查"
 description: "检查 npm 注册表、代理、证书及连接超时，避免直接修改全局配置。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # npm install ECONNRESET、ETIMEDOUT：从 Registry 到代理逐项检查

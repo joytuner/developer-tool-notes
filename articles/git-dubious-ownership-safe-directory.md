@@ -3,6 +3,7 @@ layout: default
 title: "Git dubious ownership 报错是什么意思？安全处理 safe.directory"
 description: "识别仓库所有权变化，并按最小范围处理 Git 的安全目录检查。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # Git dubious ownership 报错是什么意思？安全处理 safe.directory
