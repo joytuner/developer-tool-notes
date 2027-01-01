@@ -23,4 +23,4 @@ last_modified_at: 2027-01-01
 ## 参考与延伸
 
 - [官方文档或技术标准](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-git-large-file-storage)
-- [Git reset 后提交找不到了？用 reflog 建一个恢复分支](https://joytuner.github.io/developer-tool-notes/articles/git-reflog-recover-commit.html)
+- [Git reset 后提交找不到了？用 reflog 建一个恢复分支](https://docs.joytun.net/developer-tool-notes/articles/git-reflog-recover-commit.html)

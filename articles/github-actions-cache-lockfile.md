@@ -25,4 +25,4 @@ CI 日志每次显示下载数百个包，首先确认慢的是安装环节，�
 ## 参考与延伸
 
 - [官方文档或技术标准](https://docs.github.com/en/actions/reference/workflows-and-actions/dependency-caching)
-- [Git LFS、GitHub Release、普通 Git：大文件到底该放哪？](https://joytuner.github.io/developer-tool-notes/articles/git-lfs-release-artifacts-choice.html)
+- [Git LFS、GitHub Release、普通 Git：大文件到底该放哪？](https://docs.joytun.net/developer-tool-notes/articles/git-lfs-release-artifacts-choice.html)

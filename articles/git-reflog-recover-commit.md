@@ -33,4 +33,4 @@ git diff --stat HEAD rescue-before-reset
 ## 参考与延伸
 
 - [官方文档或技术标准](https://git-scm.com/docs/git-reflog)
-- [GitHub Actions 每次都重新下载依赖？检查 Cache Key 和锁文件](https://joytuner.github.io/developer-tool-notes/articles/github-actions-cache-lockfile.html)
+- [GitHub Actions 每次都重新下载依赖？检查 Cache Key 和锁文件](https://docs.joytun.net/developer-tool-notes/articles/github-actions-cache-lockfile.html)
