@@ -10,6 +10,10 @@ Codex、Claude Code、Git、Docker 等开发工具的实用配置、排错及使
 
 ## 最新文章
 
+- [Git reset 后提交找不到了？用 reflog 建一个恢复分支](articles/git-reflog-recover-commit.html) — 通过本地引用日志查找丢失提交，先保留分支再核验差异。（技术）
+- [GitHub Actions 每次都重新下载依赖？检查 Cache Key 和锁文件](articles/github-actions-cache-lockfile.html) — 以锁文件哈希作为缓存依据，区分精确命中与后备缓存。（技术）
+- [Git LFS、GitHub Release、普通 Git：大文件到底该放哪？](articles/git-lfs-release-artifacts-choice.html) — 按文件编辑频率、发布用途和协作者下载成本做选择。（分享推荐）
+
 - [pip install ReadTimeout：先检查 Python、索引和代理配置](articles/pip-install-read-timeout-config.html) — 用 pip config debug、最小下载与日志定位包安装超时。（技术）
 - [GitHub Actions 一直 Queued 不运行？先看官方状态和任务队列](articles/github-actions-queued-runner-delay.html) — 判断持续排队是运行器分配、并发等待还是配置问题，并正确决定是否重试。（技术）
 - [开发者网络工具怎么选？curl、浏览器 DevTools 和日志各查什么](articles/developer-network-toolkit.html) — 依据目标是 HTTP、应用内部还是连接路径选择排错工具。（分享推荐）
