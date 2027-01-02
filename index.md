@@ -2,7 +2,7 @@
 layout: default
 title: "开发工具实战笔记"
 description: "Codex、Claude Code、Git、Docker 等开发工具的实用配置、排错及使用笔记。"
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # 开发工具实战笔记
@@ -10,6 +10,11 @@ last_modified_at: 2027-01-01
 Codex、Claude Code、Git、Docker 等开发工具的实用配置、排错及使用笔记。
 
 ## 最新文章
+
+- [GitHub 分支已删除，本地 git branch -r 还在？用 fetch --prune](articles/git-fetch-prune-stale-remote-branches.html) — 区分本地分支、远程跟踪引用和服务端分支，先预览再清理。（技术）
+- [GitHub HTTPS clone 正常，SSH clone 超时？它们不走同一连接](articles/ssh-git-https-proxy-difference.html) — 核对 Git remote URL、SSH 与 HTTPS 的监听和应用代理差异。（技术）
+- [开发者常出差：依赖缓存、离线文档和网络服务怎么分工？](articles/developer-dependency-cache-offline.html) — 按代码依赖、仓库缓存和远端 AI 任务选择减少断网损失的方法。（分享推荐）
+- [终端临时代理和全局代理有什么区别？避免配置残留](articles/developer-proxy-env-shell-scope.html) — 理解环境变量的进程继承和工具自己的网络配置，排错时避免泄露。（经验与推荐）
 
 - [Git reset 后提交找不到了？用 reflog 建一个恢复分支](articles/git-reflog-recover-commit.html) — 通过本地引用日志查找丢失提交，先保留分支再核验差异。（技术）
 - [GitHub Actions 每次都重新下载依赖？检查 Cache Key 和锁文件](articles/github-actions-cache-lockfile.html) — 以锁文件哈希作为缓存依据，区分精确命中与后备缓存。（技术）
